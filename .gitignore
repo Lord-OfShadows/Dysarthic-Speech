@@ -1,0 +1,11 @@
+__pycache__/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+
+# model weights: publish these on the Hugging Face Hub, not in git
+*.pt
+*.safetensors
+model/
