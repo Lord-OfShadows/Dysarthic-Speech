@@ -9,3 +9,7 @@ dist/
 *.pt
 *.safetensors
 model/
+
+# training runs from the notebook (weights + metrics)
+outputs/
+/model_meta.json
