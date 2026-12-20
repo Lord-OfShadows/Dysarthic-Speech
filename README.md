@@ -42,7 +42,7 @@ The HuBERT backbone is mostly frozen. LoRA adapters are injected into the attent
 
 ## Anti-Overfitting Edition
 
-[`dysarthria_hubert_lora_antioverfitting (1).ipynb`](dysarthria_hubert_lora_antioverfitting%20(1).ipynb) contains the more heavily regularized experiment described in the report. It includes:
+[`dysarthria_hubert_lora_antioverfitting_r8.ipynb`](dysarthria_hubert_lora_antioverfitting_r8.ipynb) contains the more heavily regularized experiment described in the report. It includes:
 
 - LoRA rank `r=8`, alpha `16`, and dropout `0.2`
 - Classifier-head dropout of `0.6`
@@ -56,7 +56,7 @@ The HuBERT backbone is mostly frozen. LoRA adapters are injected into the attent
 
 ## Notebook Variants
 
-- [`dysarthria_hubert_lora_antioverfitting (1).ipynb`](dysarthria_hubert_lora_antioverfitting%20(1).ipynb): the regularized r=8 experiment (5 s clips, 128→32 head) with expanded metrics and augmentation.
+- [`dysarthria_hubert_lora_antioverfitting_r8.ipynb`](dysarthria_hubert_lora_antioverfitting_r8.ipynb): the regularized r=8 experiment (5 s clips, 128→32 head) with expanded metrics and augmentation.
 - [`dysarthria_hubert_lora_antioverfitting.ipynb`](dysarthria_hubert_lora_antioverfitting.ipynb): r=4 configuration (3 s clips, 256→64 head) with a lighter augmentation function.
 - [`dysarthria_hubert_lora_fixed.ipynb`](dysarthria_hubert_lora_fixed.ipynb): compatibility-focused version with the simpler LoRA configuration (`r=4`, alpha `8`, dropout `0.1`).
 - [`DL_Report.pdf`](DL_Report.pdf): project report and discussion.

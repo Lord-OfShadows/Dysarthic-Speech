@@ -35,7 +35,7 @@ LABELS = ("control", "dysarthric")
 # model_meta.json, so it is recognised from the head shape when missing.
 _KNOWN_VARIANTS = {
     (256, 64): 3.0,  # dysarthria_hubert_lora_fixed / antioverfitting.ipynb (r=4)
-    (128, 32): 5.0,  # dysarthria_hubert_lora_antioverfitting (1).ipynb (r=8)
+    (128, 32): 5.0,  # dysarthria_hubert_lora_antioverfitting_r8.ipynb (r=8)
 }
 
 
